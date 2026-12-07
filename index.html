@@ -634,6 +634,21 @@ footer .wrap{justify-content:center;text-align:center}
   </div>
   <div class="stats rv"><div><b data-n="6" data-s="+ Yrs">0</b><span>Years of Experience</span></div><div><b data-n="1000" data-s="+">0</b><span>3D Renders &amp; Presentation Visuals</span></div><div><b data-n="500" data-s="+">0</b><span>Workplace Layouts &amp; Project Deliverables</span></div></div>
 </div></section>
+<section id="about"><div class="wrap two">
+  <div><div class="eyebrow rv">About Me</div><h2 class="rv">A little about me</h2></div>
+  <div class="rv" style="--d:.1s">
+    <p class="lead">I’m a 3D visualization artist and workplace and interior designer based in Chennai, India. At Riverstone Infotech, I developed 2D floor plans and furniture layouts and built 3D visuals for proposals and client reviews.</p>
+    <p class="lead">I use AutoCAD for space planning and technical drawings, SketchUp and 3ds Max for modeling, and Enscape and V-Ray for rendering. I refine images in Photoshop and prepare client presentations in InDesign and PowerPoint. My Civil Engineering background helps me keep renders technically accurate and coordinate with architects, engineers and vendors.</p>
+    <p class="lead">I’ve also mentored junior designers in 3D visualization workflows, technical drawing standards and documentation practices.</p>
+  </div>
+</div></section>
+
+<section id="skills" class="dark"><div class="wrap">
+  <div class="eyebrow rv">Skills &amp; Expertise</div><h2 class="rv">What I bring to a project</h2>
+  <div class="sk" id="skg"></div>
+  <h3 class="rv" style="margin:50px 0 6px;font-size:26px">Software Expertise</h3><div class="chips rv" id="sws"></div>
+</div></section>
+
 <section id="projects" aria-label="Projects"><div class="wrap">
   <h2>Selected 3D Work</h2>
   <nav class="learning-nav project-selector" aria-label="Portfolio projects"><a href="#workplace-project" aria-current="true">Workplace &amp; Executive Interiors</a><a href="#learning-project">Learning Space Design</a><a href="#photorealistic-renders">Photorealistic Renders</a></nav>
@@ -920,25 +935,10 @@ footer .wrap{justify-content:center;text-align:center}
         <p class="animation-duration">1:40</p>
         <p>This 3D animation walks through the assembly process from individual components to the finished product. Each stage builds on the previous one, making it easier to see where the parts belong and how they fit together.</p>
         <p>The white background keeps attention on the components and their movement. Viewers can follow the order of assembly and see how each part contributes to the final form.</p>
-        <a class="btn o" href="https://youtu.be/8yiyGDueP7Q" target="_blank" rel="noopener noreferrer" aria-describedby="animation-8yiyGDueP7Q">See the animation</a>
+        <a class="btn o" href="https://youtu.be/6WrAs8rSX3Y" target="_blank" rel="noopener noreferrer" aria-describedby="animation-8yiyGDueP7Q">See the animation</a>
       </div>
     </article>
   </div>
-</div></section>
-
-<section id="about"><div class="wrap two">
-  <div><div class="eyebrow rv">About Me</div><h2 class="rv">A little about me</h2></div>
-  <div class="rv" style="--d:.1s">
-    <p class="lead">I’m a 3D visualization artist and workplace and interior designer based in Chennai, India. At Riverstone Infotech, I developed 2D floor plans and furniture layouts and built 3D visuals for proposals and client reviews.</p>
-    <p class="lead">I use AutoCAD for space planning and technical drawings, SketchUp and 3ds Max for modeling, and Enscape and V-Ray for rendering. I refine images in Photoshop and prepare client presentations in InDesign and PowerPoint. My Civil Engineering background helps me keep renders technically accurate and coordinate with architects, engineers and vendors.</p>
-    <p class="lead">I’ve also mentored junior designers in 3D visualization workflows, technical drawing standards and documentation practices.</p>
-  </div>
-</div></section>
-
-<section id="skills" class="dark"><div class="wrap">
-  <div class="eyebrow rv">Skills &amp; Expertise</div><h2 class="rv">What I bring to a project</h2>
-  <div class="sk" id="skg"></div>
-  <h3 class="rv" style="margin:50px 0 6px;font-size:26px">Software Expertise</h3><div class="chips rv" id="sws"></div>
 </div></section>
 
 <section id="experience" class="dark"><div class="wrap">
@@ -1027,7 +1027,7 @@ $("#sws").innerHTML=SW.map(x=>`<span class="card">${x}</span>`).join("");
 $("#wg").innerHTML=WHY.map((w,i)=>`<div class="card rv" style="--d:${i*.06}s"><div class="n">0${i+1}</div><h3>${E(w[0])}</h3><p style="color:var(--m2);font-size:15px">${w[1]}</p></div>`).join("");
 
 
-const NAV=[["Home","#home"],["Projects","#projects"],["Animations","#animations"],["About Me","#about"],["Skills & Expertise","#skills"],["Professional Experience","#experience"],["Key Achievements","#achievements"],["Certifications","#certifications"],["Education","#education"],["How I Work","#why"],["Contact","#contact"]];
+const NAV=[["Home","#home"],["About Me","#about"],["Skills & Expertise","#skills"],["Projects","#projects"],["Animations","#animations"],["Professional Experience","#experience"],["Key Achievements","#achievements"],["Certifications","#certifications"],["Education","#education"],["How I Work","#why"],["Contact","#contact"]];
 $("#ovg").innerHTML=`<div><h4>Navigate</h4>${NAV.map(n=>`<a href="${n[1]}">${E(n[0])}</a>`).join("")}</div>`
  + `<div><h4>Projects</h4>${$('.learning-nav[aria-label="Portfolio projects"]').innerHTML}</div>`;
 const projectSelector=$(".project-selector");
